@@ -72,4 +72,4 @@ cmake --build build
 - Heckbert, Paul. 1982. Color Image Quantization for Frame Buffer Display. *SIGGRAPH*. 中位切，按像素误差把颜色分成至多 256 组。
 - Floyd, Robert W., and Louis Steinberg. 1976. An Adaptive Algorithm for Spatial Grey Scale. *Proceedings of the Society for Information Display* 17: 75–77. 误差扩散。相近色才扩散、大色差边界停住，是在这套扩散上加的限制。
 
-许可证是 [Apache License 2.0](LICENSE)。`third_party/` 里的 stb 头文件是 public domain，只给命令行读写 PNG 和 JPEG。
+许可证是 [MITNC-1.0](LICENSE)。`third_party/` 里的 stb 头文件是 public domain，只给命令行读写 PNG 和 JPEG。
